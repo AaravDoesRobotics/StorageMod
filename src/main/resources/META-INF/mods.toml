@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[51,)"
+license="MIT"
+
+[[dependencies.storagemod]]
+    modId="forge"
+    mandatory=true
+    versionRange="[51,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.storagemod]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.11,1.22)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[mods]]
+    modId="storagemod"
+    version="1.0.0"
+    displayName="Hypixel Storage Mod"
+    description='''
+Opens your Hypixel Skyblock Ender Chest and Backpacks via a keybind or command,
+mimicking the /storage GUI layout with page navigation.
+'''
