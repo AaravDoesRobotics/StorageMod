@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: HypixelStorageMod
+Specification-Vendor: storagemod
+Specification-Version: 1
+Implementation-Title: HypixelStorageMod
+Implementation-Version: 1.0.0
+Implementation-Vendor: storagemod
+MixinConfigs: storagemod.mixins.json
+
