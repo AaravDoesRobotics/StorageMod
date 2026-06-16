@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.storagemod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ChatMixin"
+  ],
+  "client": [
+    "ChatMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "storagemod.refmap.json"
+}

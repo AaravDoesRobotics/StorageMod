@@ -1,0 +1,7 @@
+Java Launcher: /Library/Java/JavaVirtualMachines/temurin-21.jdk/Contents/Home/bin/java
+Arguments: '--inJar, /Users/aarav/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.21-51.0.33/forge-1.21-51.0.33-injected.jar, --outJar, /Users/aarav/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.21-51.0.33_mapped_official_1.21/forge-1.21-51.0.33_mapped_official_1.21.jar, --logFile, accesstransform.log, --atFile, /Users/aarav/Downloads/StorageMod/build/_atJar_4/parent_at.cfg'
+Classpath:
+ - /Users/aarav/.gradle/caches/forge_gradle/maven_downloader/net/minecraftforge/accesstransformers/8.2.1/accesstransformers-8.2.1-fatjar.jar
+Working directory: /Users/aarav/Downloads/StorageMod/build/_atJar_4
+Main class: net.minecraftforge.accesstransformer.TransformerProcessor
+====================================
